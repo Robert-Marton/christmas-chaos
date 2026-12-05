@@ -1,5 +1,5 @@
 (()=>{ "use strict";
-const KEY='cc-adventure-v1.checkpoint', MUTE='cc-adventure-v1.muted';
+const KEY='cc-adventure-v1.checkpoint', MUTE='cc-adventure-v2.muted';
 const pages=['./index.html','./lichter-chaos.html','./krampus-express.html','./backstreet-elves.html','./das-letzte-packerl.html'];
 function get(k){try{return localStorage.getItem(k)}catch{return null}}
 function set(k,v){try{localStorage.setItem(k,String(v));return true}catch{return false}}
